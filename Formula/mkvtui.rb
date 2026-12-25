@@ -12,11 +12,12 @@ class Mkvtui < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/beyondcompute/tap"
-    manifest_sha256 "38c1711040cfc8477c9208799d522969c6da435aeac9abd7eeb3aa52ad1bbff9"
-    sha256 cellar: :any, arm64_tahoe:   "3543cb79f39929a99e455301926700617745b9ded4eead51a6eb5eb7ff945f69"
-    sha256 cellar: :any, arm64_sequoia: "c18a26f8c03259f2b426313e5ad7979243206b11c235387231a276e63e699746"
-    sha256 cellar: :any, arm64_linux:   "c635bb3beb93eb2c45819048b252d1869e7ce6692eb1db3e5b0c25d0f1662971"
-    sha256 cellar: :any, x86_64_linux:  "dfe1c78c7093f78e11d1844398f896e80fc2eb9aa75db30efb40916cf2763f6b"
+    rebuild 1
+    manifest_sha256 "2d48802623dd29a9e37ccd5b7631bdf4b5246dcc2bf52052fcbe1ee752281344"
+    sha256 cellar: :any, arm64_tahoe:   "f96b85649bbfd06466305fe4e8e6af7a0f93cc8045ebbf94408f926e7e19099d"
+    sha256 cellar: :any, arm64_sequoia: "6c630500f0f5bd9014efd5f9d479f5a77b699b7c14bc7ab52d8d2942d646a30a"
+    sha256 cellar: :any, arm64_linux:   "b602334a3504527c350880537a35b60244f21ba2a05d17f920b253d01b827f65"
+    sha256 cellar: :any, x86_64_linux:  "6b0170a337ea4be936d4a42daacbba5f3e659d48be0b5408072a44d5a916c083"
   end
 
   depends_on "autoconf" => :build
