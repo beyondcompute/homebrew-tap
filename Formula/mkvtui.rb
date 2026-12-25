@@ -10,6 +10,15 @@ class Mkvtui < Formula
     regex(/^mkvtui-v?(\d+(?:\.\d+)+)$/i)
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/beyondcompute/tap"
+    manifest_sha256 "38c1711040cfc8477c9208799d522969c6da435aeac9abd7eeb3aa52ad1bbff9"
+    sha256 cellar: :any, arm64_tahoe:   "3543cb79f39929a99e455301926700617745b9ded4eead51a6eb5eb7ff945f69"
+    sha256 cellar: :any, arm64_sequoia: "c18a26f8c03259f2b426313e5ad7979243206b11c235387231a276e63e699746"
+    sha256 cellar: :any, arm64_linux:   "c635bb3beb93eb2c45819048b252d1869e7ce6692eb1db3e5b0c25d0f1662971"
+    sha256 cellar: :any, x86_64_linux:  "dfe1c78c7093f78e11d1844398f896e80fc2eb9aa75db30efb40916cf2763f6b"
+  end
+
   depends_on "autoconf" => :build
   depends_on "automake" => :build
   depends_on "cmark" => :build
